@@ -20,6 +20,7 @@ use core\di;
 use core\exception\moodle_exception;
 use Exception;
 use local_ai_manager\local\tenant;
+use local_ai_manager\local\tenant_factory;
 use local_ai_manager\manager;
 
 /**
@@ -41,7 +42,10 @@ class local_ai_manager implements ai_backend {
             return false;
         }
 
-        $tenant = di::get(tenant::class);
+        // Since local_ai_manager 5.4 the tenant must not be retrieved from the DI container directly any more.
+        $tenant = class_exists(tenant_factory::class)
+            ? di::get(tenant_factory::class)->get()
+            : di::get(tenant::class);
         if (!$tenant->is_tenant_allowed()) {
             return false;
         }

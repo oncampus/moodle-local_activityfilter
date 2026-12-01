@@ -24,8 +24,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_activityfilter';
-$plugin->release = '2.2.0';
-$plugin->version = 2026110200;
+$plugin->release = '2.2.1';
+$plugin->version = 2026120100;
 $plugin->requires = 2026100500;
 $plugin->supported = [503, 503];
 $plugin->maturity = MATURITY_STABLE;
