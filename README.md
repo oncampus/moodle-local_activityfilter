@@ -9,15 +9,15 @@ Suggest activities for specific tasks
 - Adjustable system and plugin prompt
 
 ## Installation
-1. Clone the repository to the '/local/pluginname' directory of the Moodle installation.
-2. Go to **Website Administration → System Messages** to initiate or execute the installation 'admin/cli/upgrade.php'.
+1. Clone the repository into the `/local/activityfilter` directory of the Moodle installation.
+2. Go to **Site administration → Notifications** to complete the installation, or run `admin/cli/upgrade.php`.
 
 ### Prerequisites
-- Depends on the AI subsystem (generate_text)
+- Depends on the AI subsystem (generate_text), or alternatively on `local_ai_manager` as AI backend
 
 ## Configuration
 
-Once installed, the plugin can be configured in the following ways: **Website Administration → Plugins → Local Plugins → Plugin Name** 
+Once installed, the plugin can be configured in the following ways: **Site administration → Plugins → Local plugins → Activity Filter**
 
 Before starting the plugin, the following settings must be set: 
 - AI Subsystem must be enabled, with at least one text generation option Settings: 
